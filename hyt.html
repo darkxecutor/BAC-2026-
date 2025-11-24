@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العد التنازلي للبكالوريا 2026</title>
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: #111111;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            text-align: center;
+            flex: 1;
+        }
+        
+        .countdown-section {
+            padding: 3rem 0;
+        }
+        
+        .countdown-title {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .countdown-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.8;
+        }
+        
+        /* Countdown Timer */
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        
+        .countdown-unit {
+            background-color: #111111;
+            padding: 1.5rem;
+            border-radius: 10px;
+            min-width: 120px;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+        }
+        
+        .countdown-value {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .countdown-label {
+            font-size: 1rem;
+            text-transform: uppercase;
+            opacity: 0.7;
+        }
+        
+        /* YouTube Icon */
+        .youtube-icon {
+            margin: 3rem auto;
+            max-width: 200px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        .youtube-icon:hover {
+            transform: scale(1.05);
+        }
+        
+        .youtube-icon img {
+            width: 100%;
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        
+        .good-luck {
+            margin-top: 1rem;
+            font-size: 1.2rem;
+            font-weight: 300;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #111111;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .countdown-unit {
+                min-width: 100px;
+                padding: 1rem;
+            }
+            
+            .countdown-value {
+                font-size: 2rem;
+            }
+            
+            .countdown-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .countdown-container {
+                gap: 1rem;
+            }
+            
+            .countdown-unit {
+                min-width: 80px;
+                padding: 0.8rem;
+            }
+            
+            .countdown-value {
+                font-size: 1.5rem;
+            }
+            
+            .countdown-label {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">البكالوريا 2026</div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <section class="countdown-section">
+            <h1 class="countdown-title">العد التنازلي للبكالوريا 2026</h1>
+            <p class="countdown-subtitle">الوقت المتبقي حتى 4 يونيو 2026 الساعة 8:00 صباحاً</p>
+            
+            <!-- Countdown Timer -->
+            <div class="countdown-container">
+                <div class="countdown-unit">
+                    <div class="countdown-value" id="days">00</div>
+                    <div class="countdown-label">أيام</div>
+                </div>
+                <div class="countdown-unit">
+                    <div class="countdown-value" id="hours">00</div>
+                    <div class="countdown-label">ساعات</div>
+                </div>
+                <div class="countdown-unit">
+                    <div class="countdown-value" id="minutes">00</div>
+                    <div class="countdown-label">دقائق</div>
+                </div>
+                <div class="countdown-unit">
+                    <div class="countdown-value" id="seconds">00</div>
+                    <div class="countdown-label">ثواني</div>
+                </div>
+            </div>
+            
+            <!-- YouTube Icon -->
+            <div class="youtube-icon" id="youtube-icon">
+                <img src="https://i.postimg.cc/cH51nGtT/212-704-523124-20251123-175020.jpg" alt="قناة اليوتيوب">
+                <p class="good-luck">☠︎︎Good Luck</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>العد التنازلي للبكالوريا 2026/2025©</p>
+    </footer>
+
+    <script>
+        // Set the target date and time
+        const targetDate = new Date('June 4, 2026 08:00:00').getTime();
+        
+        // Get DOM elements
+        const daysElement = document.getElementById('days');
+        const hoursElement = document.getElementById('hours');
+        const minutesElement = document.getElementById('minutes');
+        const secondsElement = document.getElementById('seconds');
+        const youtubeIcon = document.getElementById('youtube-icon');
+        
+        // Update the countdown every second
+        const countdown = setInterval(function() {
+            // Get current date and time
+            const now = new Date().getTime();
+            
+            // Calculate remaining time
+            const timeRemaining = targetDate - now;
+            
+            // If the countdown is over
+            if (timeRemaining < 0) {
+                clearInterval(countdown);
+                daysElement.textContent = '00';
+                hoursElement.textContent = '00';
+                minutesElement.textContent = '00';
+                secondsElement.textContent = '00';
+                
+                // Update the title to show exam has started
+                document.querySelector('.countdown-title').textContent = 'امتحان البكالوريا قد بدأ!';
+                return;
+            }
+            
+            // Calculate days, hours, minutes, seconds
+            const days = Math.floor(timeRemaining / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeRemaining % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeRemaining % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeRemaining % (1000 * 60)) / 1000);
+            
+            // Display the results
+            daysElement.textContent = days.toString().padStart(2, '0');
+            hoursElement.textContent = hours.toString().padStart(2, '0');
+            minutesElement.textContent = minutes.toString().padStart(2, '0');
+            secondsElement.textContent = seconds.toString().padStart(2, '0');
+        }, 1000);
+        
+        // YouTube icon click event
+        youtubeIcon.addEventListener('click', function() {
+            window.open('https://youtube.com/@darkxecutor?si=r3Z__L5-KkshaPny', '_blank');
+        });
+    </script>
+</body>
+</html>
